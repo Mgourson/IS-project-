@@ -3,3 +3,5 @@ can you see this
 lock in tommy
 pls can you see this
 howdy this tommy
+pip install pandas numpy statsmodels openpyxl
+python airbnb_price_regression.py cleaned_airbnb_data.xlsx results.xlsx
